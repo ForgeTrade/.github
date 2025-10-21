@@ -1,4 +1,4 @@
-# ForgeTrade
+# ForgeQuant
 
 **Quantitative Trading Infrastructure**
 
@@ -26,7 +26,7 @@ Building production-ready algorithmic trading systems with institutional-grade r
 
 ## 📊 Active Projects
 
-### [aggregator](https://github.com/ForgeTrade/aggregator)
+### [signal-aggregator](https://github.com/ForgeQuant/signal-aggregator)
 Multi-Horizon Signal Aggregator - Production system for combining trading signals from multiple agents across 1d/20d/60d horizons.
 
 **Status**: Production Ready
